@@ -1,5 +1,3 @@
-# CloseConnection
-
 Sent by the server when a connection is closed.
 It contains the reason for closing the connection.
 The client should try to reconnect if the reasons was a server shutdown.
