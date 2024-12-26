@@ -1,5 +1,3 @@
-# OpenConnection
-
 Sent by the server when a connection is established.
 
 | Field | Type   | Description                                     | Required | Example                        |
