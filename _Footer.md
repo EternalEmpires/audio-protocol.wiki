@@ -1,0 +1,1 @@
+Official documentation for the EternalEmpires audio system. The audio system is responsible for giving NPC's a voice and letting players communicate.
