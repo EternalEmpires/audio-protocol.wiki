@@ -1,0 +1,9 @@
+# Packets
+- [OpenConnectionPacket](https://github.com/EternalEmpires/audio-protocol/wiki/OpenConnectionPacket)
+- [CloseConnectionPacket](https://github.com/EternalEmpires/audio-protocol/wiki/CloseConnectionPacket)
+- [UpdatePositionPacket](https://github.com/EternalEmpires/audio-protocol/wiki/UpdatePositionPacket)
+- [AddAudioSourcePacket](https://github.com/EternalEmpires/audio-protocol/wiki/AddAudioSourcePacket)
+- [RemoveAudioSourcePacket](https://github.com/EternalEmpires/audio-protocol/wiki/RemoveAudioSourcePacket)
+- [UpdateAudioSourcePacket](https://github.com/EternalEmpires/audio-protocol/wiki/UpdateAudioSourcePacket)
+- [RequestAudioInputActivationPacket](https://github.com/EternalEmpires/audio-protocol/wiki/RequestAudioInputActivationPacket)
+- [RequestAudioInputDeactivationPacket](https://github.com/EternalEmpires/audio-protocol/wiki/RequestAudioInputDeactivationPacket)
