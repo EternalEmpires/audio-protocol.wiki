@@ -5,9 +5,12 @@ only be opened once, if a second attempt is made it will be rejected.
 
 `https://eternalempires.net/audio?code={CODE}`
 
+The url to connect to the webplayer, if you are logged in to the eternalempires website
+you don't need to provide the code.
+
 | Parameter | Description                                        | Required |
 |-----------|----------------------------------------------------|----------|
-| code      | The code that was provided by the minecraft server | True     |
+| code      | The code that was provided by the minecraft server | False    |
 
 ## Connecting to the Audio Session
 
