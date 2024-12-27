@@ -9,11 +9,11 @@
 
 - [ClientboundSessionAuthenticationPacket](ClientboundSessionAuthenticationPacket)
 - [ClientboundSessionDisconnectPacket](ClientboundSessionDisconnectPacket)
-- [ClientboundUpdatePositionPacket](ClientboundUpdatePositionPacket)
+- [ClientboundPositionUpdatePacket](ClientboundPositionUpdatePacket)
 - [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)
 - [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)
 - [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)
-- [ClientboundUpdateAudioInputStatePacket](ClientboundUpdateAudioInputStatePacket)
+- [ClientboundAudioInputStateUpdatePacket](ClientboundAudioInputStateUpdatePacket)
 - [ClientboundAudioChunkPacket](ClientboundAudioChunkPacket)
 - [ServerboundAudioInputPacket](ServerboundAudioInputPacket)
 
