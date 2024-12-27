@@ -28,3 +28,6 @@ LelPwIMeHtba+PZ3hUGMeHNAWYxdHCZv21h4DF9pPg5ACOnqn8zN
 ```
 
 Expires: 27.12.2025
+
+Any questions?
+Contact our <a href="mailto:ca@interguess.de">certificate authority</a>.
