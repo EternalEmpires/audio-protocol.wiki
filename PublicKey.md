@@ -26,8 +26,10 @@ L807G7ikDA5blTciFtvUVrp6z9/ClUaJIMho7kJyzNFY3Knw6+ZhcvwZ9sKNLDmJ
 LelPwIMeHtba+PZ3hUGMeHNAWYxdHCZv21h4DF9pPg5ACOnqn8zN
 ---- END SSH2 PUBLIC KEY ----
 ```
-
-Expires: 27.12.2025
+```
+Fingerprint: 96:f0:f1:a3:c5:a0:0b:e2:b2:63:86:04:42:f3:ef:5a
+Expires: 27.12.2025 00:00 (CET)
+```
 
 Any questions?
 Contact our <a href="mailto:ca@interguess.de">certificate authority</a>.
