@@ -16,6 +16,10 @@ you don't need to provide the code.
 
 `wss://audio.eternalempires.ovh?code={CODE}&secret={SECRET}`
 
+We use separate OVHCloud servers for proxying outgoing traffic from our network.
+
+If there are problems with OVHCloud, our system automatically falls back to servers from other providers. We never use our regular servers for proxying outbound traffic.
+
 | Parameter | Description                                              | Required |
 |-----------|----------------------------------------------------------|----------|
 | code      | The code that was provided by the minecraft server       | True     |
