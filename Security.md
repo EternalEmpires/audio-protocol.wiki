@@ -12,3 +12,6 @@ Germany
 ```
 
 via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our hotline <a href="https://eternalempires.github.io/oncall/?number=+13166009988">+1 316 6009988</a>
+
+<hr>
+Click <a href="https://github.com/EternalEmpires/audio-protocol/wiki/PublicKey">here</a> to view the public key of the audio system.
