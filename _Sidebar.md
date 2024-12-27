@@ -4,14 +4,14 @@
 
 # Packets
 
-- [ClientboundSessionAuthenticationPacket](ClientboundSessionAuthenticationPacket.md)
-- [ClientboundSessionDisconnectPacket](ClientboundSessionDisconnectPacket.md)
-- [ClientboundUpdatePositionPacket](ClientboundUpdatePositionPacket.md)
-- [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket.md)
-- [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket.md)
-- [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket.md)
-- [ClientboundUpdateAudioInputStatePacket](ClientboundUpdateAudioInputStatePacket.md)
-- [ServerboundAudioInputPacket](ServerboundAudioInputPacket.md)
+- [ClientboundSessionAuthenticationPacket](ClientboundSessionAuthenticationPacket)
+- [ClientboundSessionDisconnectPacket](ClientboundSessionDisconnectPacket)
+- [ClientboundUpdatePositionPacket](ClientboundUpdatePositionPacket)
+- [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)
+- [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)
+- [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)
+- [ClientboundUpdateAudioInputStatePacket](ClientboundUpdateAudioInputStatePacket)
+- [ServerboundAudioInputPacket](ServerboundAudioInputPacket)
 
 # Objects
 
