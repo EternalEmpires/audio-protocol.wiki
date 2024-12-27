@@ -1,6 +1,8 @@
 # Navigation
 
 - [Home](Home)
+- [Connecting](Connecting)
+- [Packets](Packets)
 - [PublicKey](PublicKey)
 
 # Packets
