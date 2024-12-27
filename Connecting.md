@@ -1,5 +1,3 @@
-# Connecting
-
 You can use the following URL's to connect to the audio system of EternalEmpires. Please note that each connection can
 only be opened once, if a second attempt is made it will be rejected.
 
