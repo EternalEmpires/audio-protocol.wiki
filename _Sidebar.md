@@ -1,7 +1,7 @@
 # Navigation
 
 - [Home](Home)
-- [Public Key](PublicKey)
+- [PublicKey](PublicKey)
 
 # Packets
 
