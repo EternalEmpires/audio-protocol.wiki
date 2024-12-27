@@ -12,6 +12,7 @@
 - [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)
 - [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)
 - [ClientboundUpdateAudioInputStatePacket](ClientboundUpdateAudioInputStatePacket)
+- [ClientboundAudioChunkPacket](ClientboundAudioChunkPacket)
 - [ServerboundAudioInputPacket](ServerboundAudioInputPacket)
 
 # Objects
