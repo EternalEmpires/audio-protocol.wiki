@@ -1,6 +1,6 @@
 # Navigation
 
-- [Home](/Home)
+- [Home](Home)
 
 # Packets
 
@@ -15,4 +15,4 @@
 
 # Objects
 
-- [Location](/Location.md)
+- [Location](Location)
