@@ -11,4 +11,4 @@ Europaring 90
 Germany
 ```
 
-via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our hotline `+1 3166 009988`
+via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our hotline <a href="https://eternalempires.github.io/oncall/?number=+13166009988">+1 316 6009988</a>
