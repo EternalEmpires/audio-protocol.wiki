@@ -11,11 +11,7 @@ Europaring 90
 Germany
 ```
 
-via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our 24/7 hotline:
-- <a href="https://eternalempires.github.io/oncall/?number=+13166009988">+1 316 6009988</a> (US)
-
-Please note that all calls will be routed or proceed to the united states of america.
-This hotline uses [Twillo](https://www.twilio.com/), [Elevenlabs](https://elevenlabs.io/) and [OpenAI](https://openai.com/).
+or via email <a href="mailto:security@interguess.de">security@interguess.de</a>
 
 <hr>
 Click <a href="https://github.com/EternalEmpires/audio-protocol/wiki/PublicKey">here</a> to view the public key of the audio system.
