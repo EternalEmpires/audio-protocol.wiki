@@ -1,5 +1,3 @@
-# Packets
-
 EternalEmpires uses [MessagePack](https://msgpack.org/) to serialize the packets.
 When developing your own application you can use the following libraries to serialize and deserialize the packets:
 
