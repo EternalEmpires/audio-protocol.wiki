@@ -11,4 +11,4 @@ Europaring 90
 Germany
 ```
 
-via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our hotline `+31 970 10252000`
+via email <a href="mailto:security@interguess.de">security@interguess.de</a> or our hotline `+1 3166 009988`
