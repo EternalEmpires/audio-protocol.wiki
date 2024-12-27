@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Connecting](Connecting)
 - [Packets](Packets)
+- [Security](Security)
 - [PublicKey](PublicKey)
 
 # Packets
