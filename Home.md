@@ -22,6 +22,12 @@ only be opened once, if a second attempt is made it will be rejected.
 
 # Packets
 
+EternalEmpires uses [MessagePack](https://msgpack.org/) to serialize the packets.
+When developing your own application you can use the following libraries to serialize and deserialize the packets:
+
+- [MessagePack Java Implementation](https://github.com/msgpack/msgpack-java)
+- [MessagePack Javascript Implementation](https://github.com/msgpack/msgpack-javascript)
+
 | Packet                                                                           | Description                                                                | Type        | Id   |
 |----------------------------------------------------------------------------------|----------------------------------------------------------------------------|-------------|------|
 | [ClientboundSessionAuthenticationPacket](ClientboundSessionAuthenticationPacket) | Authenticates the connection                                               | Clientbound | 0x00 |
