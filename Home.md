@@ -6,4 +6,3 @@ Welcome to the protocol definition for the EternalEmpires audio system. The audi
 - [Connecting](Connecting)
 - [Packets](Packets)
 - [Security](Security)
-- [PublicKey](PublicKey)
