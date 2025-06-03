@@ -4,4 +4,4 @@ The client should try to reconnect if the reasons was a server shutdown.
 
 | Field  | Type   | Description                           | Required | Example                                           |
 |--------|--------|---------------------------------------|----------|---------------------------------------------------|
-| reason | string | The reason for closing the connection | Yes      | PLAYER_QUIT, SERVER_SHUTDOWN, CONNECTION_OVERRIDE |
+| reason | enum   | The reason for closing the connection | Yes      | PLAYER_QUIT, SERVER_SHUTDOWN, CONNECTION_OVERRIDE |
