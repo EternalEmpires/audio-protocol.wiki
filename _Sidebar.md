@@ -7,6 +7,7 @@
 
 # Packets
 
+- [ServerboundMicrophoneInputPacket](ServerboundMicrophoneInputPacket)
 - [ClientboundSessionDisconnectPacket](ClientboundSessionDisconnectPacket)
 - [ClientboundPositionUpdatePacket](ClientboundPositionUpdatePacket)
 - [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)
