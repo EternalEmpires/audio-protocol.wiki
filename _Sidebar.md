@@ -7,12 +7,12 @@
 
 # Packets
 
-- [ServerboundMicrophoneInputPacket](ServerboundMicrophoneInputPacket)
 - [ClientboundSessionDisconnectPacket](ClientboundSessionDisconnectPacket)
 - [ClientboundPositionUpdatePacket](ClientboundPositionUpdatePacket)
 - [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)
 - [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)
 - [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)
+- [ServerboundMicrophoneInputPacket](ServerboundMicrophoneInputPacket)
 
 # Objects
 
