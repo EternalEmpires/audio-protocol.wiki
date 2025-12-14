@@ -12,6 +12,7 @@
 - [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)
 - [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)
 - [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)
+- [ClientboundMicrophoneStateChangePacket](ClientboundMicrophoneStateChangePacket)
 - [ServerboundMicrophoneInputPacket](ServerboundMicrophoneInputPacket)
 
 # Objects
