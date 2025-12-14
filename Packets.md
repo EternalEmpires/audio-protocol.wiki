@@ -20,3 +20,5 @@ The following packets are used by the audio system of EternalEmpires:
 | [ClientboundAudioSourceCreationPacket](ClientboundAudioSourceCreationPacket)     | Creates a new audio source on the webplayer                                | Clientbound | 0x03 |
 | [ClientboundAudioSourceDeletionPacket](ClientboundAudioSourceDeletionPacket)     | Deletes a audio source on the webplayer                                    | Clientbound | 0x04 |
 | [ClientboundAudioSourceUpdatePacket](ClientboundAudioSourceUpdatePacket)         | Updates a audio source on the webplayer                                    | Clientbound | 0x05 |
+| [ClientboundMicrophoneStateChangePacket](ClientboundMicrophoneStateChangePacket)         | Changes the state of whether the client should send audio input to the server                                  | Clientbound | 0x06 |
+| [ServerboundMicrophoneInputPacket](ServerboundMicrophoneInputPacket)         | Audio segments transcribed with TTS sent to the server                                    | Serverbound | 0x01 |
