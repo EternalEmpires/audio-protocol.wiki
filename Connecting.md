@@ -9,7 +9,7 @@ You can use the following URL's to connect to the audio system of EternalEmpires
 | session   | The session secret that was provided by the minecraft server | false    |
 | language  | The language we should use for audio and the one the user uses to chat with residents. We support en-US, de-DE, es-ES, fr-FR, pt-BR, pl-PL | false |
 
-## Connecting to the Audio Session
+## Connecting to the Audio Server
 
 `wss://audio.eternalempires.net?session={SESSION}&language={LANGUAGE}`
 
